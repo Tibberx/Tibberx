@@ -1,16 +1,19 @@
-## Hi there 👋
+## 👋 Olá, eu sou a Maria Eduarda
 
-<!--
-**Tibberx/Tibberx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 Estudante de Ciência da Computação (PUCRS)
+- 💻 Foco em desenvolvimento e lógica de programação
+- 📍 Porto Alegre - RS
 
-Here are some ideas to get you started:
+### 🚀 Tecnologias
+- Java
+- HTML, CSS
+- Git e GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Projetos em destaque
+- Jogo do Número Secreto (HTML/CSS/JS)
+- Exercícios de Programação em Java
+- Desafios de lógica (beecrowd)
+
+📫 LinkedIn: https://www.linkedin.com/in/maria-eduarda-lima-costa-1715a93aa/
+
+🎯 Busco oportunidade como estagiária ou desenvolvedora júnior para aprender e evoluir na área de TI.
